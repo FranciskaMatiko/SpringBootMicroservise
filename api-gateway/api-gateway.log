@@ -1,0 +1,268 @@
+2025-08-15T14:46:07.222+03:00  INFO 10177 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : Starting ApiGatewayApplication using Java 24.0.1 with PID 10177 (/home/ester/Desktop/FirstMicroservice/api-gateway/target/classes started by ester in /home/ester/Desktop/FirstMicroservice/api-gateway)
+2025-08-15T14:46:07.227+03:00  INFO 10177 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-15T14:46:08.650+03:00  INFO 10177 --- [api-gateway] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=744c21dd-e8d1-3455-8591-7ad061890d4a
+2025-08-15T14:46:09.059+03:00  INFO 10177 --- [api-gateway] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8765 (http)
+2025-08-15T14:46:09.079+03:00  INFO 10177 --- [api-gateway] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-15T14:46:09.080+03:00  INFO 10177 --- [api-gateway] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-15T14:46:09.151+03:00  INFO 10177 --- [api-gateway] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-15T14:46:09.151+03:00  INFO 10177 --- [api-gateway] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1588 ms
+2025-08-15T14:46:11.038+03:00  INFO 10177 --- [api-gateway] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2025-08-15T14:46:12.086+03:00  INFO 10177 --- [api-gateway] [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2025-08-15T14:46:12.143+03:00  INFO 10177 --- [api-gateway] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-08-15T14:46:12.400+03:00  WARN 10177 --- [api-gateway] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-08-15T14:46:12.426+03:00  INFO 10177 --- [api-gateway] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-08-15T14:46:12.457+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-08-15T14:46:12.461+03:00  INFO 10177 --- [api-gateway] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-08-15T14:46:12.471+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-08-15T14:46:12.471+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-08-15T14:46:12.471+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-08-15T14:46:12.471+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-08-15T14:46:12.471+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-08-15T14:46:12.472+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-08-15T14:46:12.472+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-08-15T14:46:12.812+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-08-15T14:46:12.814+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-08-15T14:46:12.817+03:00  INFO 10177 --- [api-gateway] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-08-15T14:46:12.821+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1755258372819 with initial instances count: 2
+2025-08-15T14:46:12.825+03:00  INFO 10177 --- [api-gateway] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application API-GATEWAY with eureka with status UP
+2025-08-15T14:46:12.826+03:00  INFO 10177 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1755258372826, current=UP, previous=STARTING]
+2025-08-15T14:46:12.828+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/localhost:api-gateway:8765: registering service...
+2025-08-15T14:46:12.845+03:00  INFO 10177 --- [api-gateway] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8765 (http) with context path '/'
+2025-08-15T14:46:12.846+03:00  INFO 10177 --- [api-gateway] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8765
+2025-08-15T14:46:12.874+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/localhost:api-gateway:8765 - registration status: 204
+2025-08-15T14:46:13.308+03:00  INFO 10177 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : Started ApiGatewayApplication in 7.994 seconds (process running for 9.154)
+2025-08-15T14:49:12.936+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-HeartbeatExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/localhost:api-gateway:8765 - Re-registering apps/API-GATEWAY
+2025-08-15T14:49:12.937+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-HeartbeatExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/localhost:api-gateway:8765: registering service...
+2025-08-15T14:49:12.946+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-HeartbeatExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/localhost:api-gateway:8765 - registration status: 204
+2025-08-15T14:49:42.950+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-08-15T14:49:42.952+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-08-15T14:49:42.953+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-08-15T14:49:42.954+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-08-15T14:49:42.954+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-08-15T14:49:42.955+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-08-15T14:49:42.956+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-08-15T14:49:42.978+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-08-15T14:49:51.173+03:00  INFO 10177 --- [api-gateway] [http-nio-8765-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-15T14:49:51.174+03:00  INFO 10177 --- [api-gateway] [http-nio-8765-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-15T14:49:51.176+03:00  INFO 10177 --- [api-gateway] [http-nio-8765-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-08-15T14:51:12.475+03:00  INFO 10177 --- [api-gateway] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-08-15T14:53:53.845+03:00  INFO 10177 --- [api-gateway] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application API-GATEWAY with eureka with status DOWN
+2025-08-15T14:53:53.845+03:00  INFO 10177 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1755258833845, current=DOWN, previous=UP]
+2025-08-15T14:53:53.846+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/localhost:api-gateway:8765: registering service...
+2025-08-15T14:53:53.848+03:00  INFO 10177 --- [api-gateway] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-15T14:53:53.851+03:00  INFO 10177 --- [api-gateway] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-15T14:53:53.856+03:00  INFO 10177 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/localhost:api-gateway:8765 - registration status: 204
+2025-08-15T14:53:53.858+03:00  INFO 10177 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-08-15T14:53:56.859+03:00  INFO 10177 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-08-15T14:53:56.879+03:00  INFO 10177 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/localhost:api-gateway:8765 - deregister  status: 200
+2025-08-15T14:53:56.881+03:00  INFO 10177 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-08-15T14:54:18.094+03:00  INFO 10971 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : Starting ApiGatewayApplication using Java 24.0.1 with PID 10971 (/home/ester/Desktop/FirstMicroservice/api-gateway/target/classes started by ester in /home/ester/Desktop/FirstMicroservice/api-gateway)
+2025-08-15T14:54:18.098+03:00  INFO 10971 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-15T14:54:19.388+03:00  INFO 10971 --- [api-gateway] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=744c21dd-e8d1-3455-8591-7ad061890d4a
+2025-08-15T14:54:19.809+03:00  INFO 10971 --- [api-gateway] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8765 (http)
+2025-08-15T14:54:19.827+03:00  INFO 10971 --- [api-gateway] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-15T14:54:19.827+03:00  INFO 10971 --- [api-gateway] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-15T14:54:19.891+03:00  INFO 10971 --- [api-gateway] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-15T14:54:19.891+03:00  INFO 10971 --- [api-gateway] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1452 ms
+2025-08-15T14:54:20.870+03:00  INFO 10971 --- [api-gateway] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-08-15T14:54:21.120+03:00  WARN 10971 --- [api-gateway] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-08-15T14:54:21.151+03:00  INFO 10971 --- [api-gateway] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-08-15T14:54:21.182+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-08-15T14:54:21.187+03:00  INFO 10971 --- [api-gateway] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-08-15T14:54:21.196+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-08-15T14:54:21.197+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-08-15T14:54:21.197+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-08-15T14:54:21.197+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-08-15T14:54:21.198+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-08-15T14:54:21.198+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-08-15T14:54:21.198+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-08-15T14:54:21.578+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-08-15T14:54:21.581+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-08-15T14:54:21.584+03:00  INFO 10971 --- [api-gateway] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-08-15T14:54:21.587+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1755258861586 with initial instances count: 2
+2025-08-15T14:54:21.593+03:00  INFO 10971 --- [api-gateway] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application API-GATEWAY with eureka with status UP
+2025-08-15T14:54:21.594+03:00  INFO 10971 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1755258861594, current=UP, previous=STARTING]
+2025-08-15T14:54:21.598+03:00  INFO 10971 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765: registering service...
+2025-08-15T14:54:21.617+03:00  INFO 10971 --- [api-gateway] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8765 (http) with context path '/'
+2025-08-15T14:54:21.618+03:00  INFO 10971 --- [api-gateway] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8765
+2025-08-15T14:54:21.667+03:00  INFO 10971 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765 - registration status: 204
+2025-08-15T14:54:21.713+03:00  INFO 10971 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : Started ApiGatewayApplication in 4.63 seconds (process running for 5.727)
+2025-08-15T14:54:41.397+03:00  INFO 10971 --- [api-gateway] [http-nio-8765-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-15T14:54:41.398+03:00  INFO 10971 --- [api-gateway] [http-nio-8765-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-15T14:54:41.400+03:00  INFO 10971 --- [api-gateway] [http-nio-8765-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-08-15T14:57:19.969+03:00  INFO 10971 --- [api-gateway] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application API-GATEWAY with eureka with status DOWN
+2025-08-15T14:57:19.970+03:00  INFO 10971 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1755259039970, current=DOWN, previous=UP]
+2025-08-15T14:57:19.971+03:00  INFO 10971 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765: registering service...
+2025-08-15T14:57:19.979+03:00  INFO 10971 --- [api-gateway] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-15T14:57:19.985+03:00  INFO 10971 --- [api-gateway] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-15T14:57:19.995+03:00  INFO 10971 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765 - registration status: 204
+2025-08-15T14:57:19.998+03:00  INFO 10971 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-08-15T14:57:23.000+03:00  INFO 10971 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-08-15T14:57:23.000+03:00  WARN 10971 --- [api-gateway] [DiscoveryClient-%d] c.netflix.discovery.TimedSupervisorTask  : task supervisor shutting down, can't accept the task
+2025-08-15T14:57:23.016+03:00  INFO 10971 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765 - deregister  status: 200
+2025-08-15T14:57:23.019+03:00  INFO 10971 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-08-15T14:57:26.599+03:00  INFO 11186 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : Starting ApiGatewayApplication using Java 24.0.1 with PID 11186 (/home/ester/Desktop/FirstMicroservice/api-gateway/target/classes started by ester in /home/ester/Desktop/FirstMicroservice/api-gateway)
+2025-08-15T14:57:26.602+03:00  INFO 11186 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-15T14:57:27.831+03:00  INFO 11186 --- [api-gateway] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=744c21dd-e8d1-3455-8591-7ad061890d4a
+2025-08-15T14:57:28.194+03:00  INFO 11186 --- [api-gateway] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8765 (http)
+2025-08-15T14:57:28.212+03:00  INFO 11186 --- [api-gateway] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-15T14:57:28.212+03:00  INFO 11186 --- [api-gateway] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-15T14:57:28.270+03:00  INFO 11186 --- [api-gateway] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-15T14:57:28.271+03:00  INFO 11186 --- [api-gateway] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1345 ms
+2025-08-15T14:57:29.585+03:00  INFO 11186 --- [api-gateway] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-08-15T14:57:29.818+03:00  WARN 11186 --- [api-gateway] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-08-15T14:57:29.846+03:00  INFO 11186 --- [api-gateway] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-08-15T14:57:29.874+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-08-15T14:57:29.879+03:00  INFO 11186 --- [api-gateway] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-08-15T14:57:29.888+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-08-15T14:57:29.888+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-08-15T14:57:29.888+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-08-15T14:57:29.889+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-08-15T14:57:29.889+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-08-15T14:57:29.889+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-08-15T14:57:29.889+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-08-15T14:57:30.222+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-08-15T14:57:30.225+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-08-15T14:57:30.227+03:00  INFO 11186 --- [api-gateway] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-08-15T14:57:30.229+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1755259050228 with initial instances count: 3
+2025-08-15T14:57:30.233+03:00  INFO 11186 --- [api-gateway] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application API-GATEWAY with eureka with status UP
+2025-08-15T14:57:30.234+03:00  INFO 11186 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1755259050234, current=UP, previous=STARTING]
+2025-08-15T14:57:30.237+03:00  INFO 11186 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765: registering service...
+2025-08-15T14:57:30.251+03:00  INFO 11186 --- [api-gateway] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8765 (http) with context path '/'
+2025-08-15T14:57:30.253+03:00  INFO 11186 --- [api-gateway] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8765
+2025-08-15T14:57:30.285+03:00  INFO 11186 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765 - registration status: 204
+2025-08-15T14:57:30.613+03:00  INFO 11186 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : Started ApiGatewayApplication in 5.409 seconds (process running for 6.538)
+2025-08-15T14:57:43.966+03:00  INFO 11186 --- [api-gateway] [http-nio-8765-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-15T14:57:43.967+03:00  INFO 11186 --- [api-gateway] [http-nio-8765-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-15T14:57:43.970+03:00  INFO 11186 --- [api-gateway] [http-nio-8765-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-08-15T15:02:29.892+03:00  INFO 11186 --- [api-gateway] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-08-15T15:07:29.895+03:00  INFO 11186 --- [api-gateway] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-08-15T15:07:37.283+03:00  INFO 11186 --- [api-gateway] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application API-GATEWAY with eureka with status DOWN
+2025-08-15T15:07:37.284+03:00  INFO 11186 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1755259657284, current=DOWN, previous=UP]
+2025-08-15T15:07:37.286+03:00  INFO 11186 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765: registering service...
+2025-08-15T15:07:37.307+03:00  INFO 11186 --- [api-gateway] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-15T15:07:37.315+03:00  INFO 11186 --- [api-gateway] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-15T15:07:37.320+03:00  INFO 11186 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765 - registration status: 204
+2025-08-15T15:07:37.328+03:00  INFO 11186 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-08-15T15:07:40.329+03:00  INFO 11186 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-08-15T15:07:40.347+03:00  INFO 11186 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765 - deregister  status: 200
+2025-08-15T15:07:40.348+03:00  INFO 11186 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-08-15T15:07:43.923+03:00  INFO 11708 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : Starting ApiGatewayApplication using Java 24.0.1 with PID 11708 (/home/ester/Desktop/FirstMicroservice/api-gateway/target/classes started by ester in /home/ester/Desktop/FirstMicroservice/api-gateway)
+2025-08-15T15:07:43.926+03:00  INFO 11708 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-15T15:07:45.451+03:00  INFO 11708 --- [api-gateway] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=744c21dd-e8d1-3455-8591-7ad061890d4a
+2025-08-15T15:07:45.865+03:00  INFO 11708 --- [api-gateway] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8765 (http)
+2025-08-15T15:07:45.887+03:00  INFO 11708 --- [api-gateway] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-15T15:07:45.888+03:00  INFO 11708 --- [api-gateway] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-15T15:07:45.957+03:00  INFO 11708 --- [api-gateway] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-15T15:07:45.958+03:00  INFO 11708 --- [api-gateway] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1647 ms
+2025-08-15T15:07:46.953+03:00  INFO 11708 --- [api-gateway] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-08-15T15:07:47.274+03:00  WARN 11708 --- [api-gateway] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-08-15T15:07:47.322+03:00  INFO 11708 --- [api-gateway] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-08-15T15:07:47.368+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-08-15T15:07:47.376+03:00  INFO 11708 --- [api-gateway] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-08-15T15:07:47.390+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-08-15T15:07:47.390+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-08-15T15:07:47.390+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-08-15T15:07:47.391+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-08-15T15:07:47.391+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-08-15T15:07:47.392+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-08-15T15:07:47.392+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-08-15T15:07:47.902+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-08-15T15:07:47.906+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-08-15T15:07:47.910+03:00  INFO 11708 --- [api-gateway] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-08-15T15:07:47.914+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1755259667911 with initial instances count: 3
+2025-08-15T15:07:47.920+03:00  INFO 11708 --- [api-gateway] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application API-GATEWAY with eureka with status UP
+2025-08-15T15:07:47.921+03:00  INFO 11708 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1755259667921, current=UP, previous=STARTING]
+2025-08-15T15:07:47.924+03:00  INFO 11708 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765: registering service...
+2025-08-15T15:07:47.946+03:00  INFO 11708 --- [api-gateway] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8765 (http) with context path '/'
+2025-08-15T15:07:47.948+03:00  INFO 11708 --- [api-gateway] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8765
+2025-08-15T15:07:47.976+03:00  INFO 11708 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765 - registration status: 204
+2025-08-15T15:07:47.983+03:00  INFO 11708 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : Started ApiGatewayApplication in 4.983 seconds (process running for 6.167)
+2025-08-15T15:08:00.778+03:00  INFO 11708 --- [api-gateway] [http-nio-8765-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-15T15:08:00.780+03:00  INFO 11708 --- [api-gateway] [http-nio-8765-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-15T15:08:00.782+03:00  INFO 11708 --- [api-gateway] [http-nio-8765-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-08-15T15:12:47.396+03:00  INFO 11708 --- [api-gateway] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-08-15T15:14:02.229+03:00  INFO 11708 --- [api-gateway] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application API-GATEWAY with eureka with status DOWN
+2025-08-15T15:14:02.231+03:00  INFO 11708 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1755260042231, current=DOWN, previous=UP]
+2025-08-15T15:14:02.232+03:00  INFO 11708 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765: registering service...
+2025-08-15T15:14:02.236+03:00  INFO 11708 --- [api-gateway] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-15T15:14:02.241+03:00  INFO 11708 --- [api-gateway] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-15T15:14:02.244+03:00  INFO 11708 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765 - registration status: 204
+2025-08-15T15:14:02.254+03:00  INFO 11708 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-08-15T15:14:05.255+03:00  INFO 11708 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-08-15T15:14:05.271+03:00  INFO 11708 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765 - deregister  status: 200
+2025-08-15T15:14:05.273+03:00  INFO 11708 --- [api-gateway] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-08-15T15:14:11.366+03:00  INFO 12206 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : Starting ApiGatewayApplication using Java 24.0.1 with PID 12206 (/home/ester/Desktop/FirstMicroservice/api-gateway/target/classes started by ester in /home/ester/Desktop/FirstMicroservice/api-gateway)
+2025-08-15T15:14:11.370+03:00  INFO 12206 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-15T15:14:12.820+03:00  INFO 12206 --- [api-gateway] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=9cc28079-7443-32e7-a9f6-fb80a18cc16d
+2025-08-15T15:14:13.634+03:00  WARN 12206 --- [api-gateway] [main] GatewayClassPathWarningAutoConfiguration : 
+
+**********************************************************
+
+The artifact spring-cloud-gateway-server is deprecated. It will be removed in the next major release. Please add spring-cloud-gateway-server-webflux dependency.
+
+**********************************************************
+
+
+2025-08-15T15:14:14.563+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2025-08-15T15:14:14.564+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2025-08-15T15:14:14.564+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2025-08-15T15:14:14.565+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2025-08-15T15:14:14.565+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2025-08-15T15:14:14.565+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2025-08-15T15:14:14.565+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2025-08-15T15:14:14.566+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2025-08-15T15:14:14.566+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2025-08-15T15:14:14.566+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2025-08-15T15:14:14.566+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2025-08-15T15:14:14.567+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2025-08-15T15:14:14.567+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2025-08-15T15:14:14.567+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2025-08-15T15:14:15.344+03:00  INFO 12206 --- [api-gateway] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-08-15T15:14:15.371+03:00  WARN 12206 --- [api-gateway] [main] s.w.s.StarterDeprecatedAutoConfiguration : 
+
+**********************************************************
+
+spring-cloud-starter-gateway is deprecated. It will be removed in the next major release. Please use spring-cloud-starter-gateway-server-webflux instead.
+
+**********************************************************
+
+
+2025-08-15T15:14:15.381+03:00  WARN 12206 --- [api-gateway] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-08-15T15:14:15.425+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-08-15T15:14:15.459+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-08-15T15:14:15.464+03:00  INFO 12206 --- [api-gateway] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-08-15T15:14:15.475+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-08-15T15:14:15.475+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-08-15T15:14:15.475+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-08-15T15:14:15.476+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-08-15T15:14:15.476+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-08-15T15:14:15.476+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-08-15T15:14:15.476+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-08-15T15:14:15.963+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-08-15T15:14:15.966+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-08-15T15:14:15.968+03:00  INFO 12206 --- [api-gateway] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-08-15T15:14:15.971+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1755260055970 with initial instances count: 3
+2025-08-15T15:14:15.975+03:00  INFO 12206 --- [api-gateway] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application API-GATEWAY with eureka with status UP
+2025-08-15T15:14:15.976+03:00  INFO 12206 --- [api-gateway] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1755260055976, current=UP, previous=STARTING]
+2025-08-15T15:14:15.978+03:00  INFO 12206 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765: registering service...
+2025-08-15T15:14:16.031+03:00  INFO 12206 --- [api-gateway] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/franciska.lan:api-gateway:8765 - registration status: 204
+2025-08-15T15:14:16.229+03:00  INFO 12206 --- [api-gateway] [main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8765 (http)
+2025-08-15T15:14:16.232+03:00  INFO 12206 --- [api-gateway] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8765
+2025-08-15T15:14:16.708+03:00  INFO 12206 --- [api-gateway] [main] c.d.api_gateway.ApiGatewayApplication    : Started ApiGatewayApplication in 6.564 seconds (process running for 7.662)
+2025-08-15T15:14:16.715+03:00  WARN 12206 --- [api-gateway] [main] o.s.b.c.p.m.PropertiesMigrationListener  : 
+The use of configuration keys that have been renamed was found in the environment:
+
+Property source 'Config resource 'class path resource [application.properties]' via location 'optional:classpath:/'':
+	Key: spring.cloud.gateway.discovery.locator.enabled
+		Line: 5
+		Replacement: spring.cloud.gateway.server.webflux.discovery.locator.enabled
+	Key: spring.cloud.gateway.discovery.locator.lower-case-service-id
+		Line: 6
+		Replacement: spring.cloud.gateway.server.webflux.discovery.locator.lower-case-service-id
+
+
+Each configuration key has been temporarily mapped to its replacement for your convenience. To silence this warning, please update your configuration to use the new keys.
+
+2025-08-15T15:19:15.478+03:00  INFO 12206 --- [api-gateway] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-08-15T15:24:15.480+03:00  INFO 12206 --- [api-gateway] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
